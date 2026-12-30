@@ -14,3 +14,7 @@
 Mac 版自带本地引擎。要在 iPhone 上查看进度、批准改动或继续对话，两端需用同一身份连接同一台服务器。
 
 [Mac 下载](https://github.com/ollupi/ollupi-desktop/releases/latest) · [使用指南](https://ollupi.app/zh/app/) · [iPhone 自签](https://ollupi.app/zh/iphone/)
+
+---
+
+**核心仓库**　[Go 引擎](https://github.com/ollupi/ollupi) · [桌面端](https://github.com/ollupi/ollupi-desktop) · [iOS](https://github.com/ollupi/ollupi-ios) · [文档](https://github.com/ollupi/ollupi-docs)
